@@ -1,0 +1,76 @@
+.temple-card {
+  > a {
+    color: $body-color;
+    display: block;
+    position: relative;
+  }
+  .img-block {
+    padding-bottom: 65%;
+  }
+  .temple-heading {
+    margin-bottom: rem-calc( 5px );
+  }
+  .terms-block {
+    display: block;
+    font-weight: 400;
+    font-size: rem-calc( 13px );
+  }
+  .tag {
+    display: inline-block;
+    background-color: $yellow;
+    font-size: rem-calc( 10px );
+    font-weight: 700;
+    line-height: 1.2;
+    text-transform: uppercase;
+    letter-spacing: rem-calc( .5px );
+    padding: rem-calc( 5px );
+    border-radius: rem-calc( 2px );
+  }
+  @include media-breakpoint-down( sm ) {
+    .content-block {
+      padding: rem-calc( 10px ) 5vw rem-calc( 20px );
+    }
+  }
+  @include media-breakpoint-up( md ) {
+    flex: 0 0 50%;
+    max-width: 50%;
+    margin-bottom: rem-calc( 30px );
+    > a {
+      padding: 0;
+      border-radius: rem-calc( 5px ) rem-calc( 5px ) 0 0;
+      overflow: hidden;
+      // box-shadow: 0 0 rem-calc( 5px ) #ddd;
+      &:hover {
+        .img-block {
+          transform: scale( 1.1 );
+        }
+      }
+    }
+    .img-block {
+      border-radius: rem-calc( 5px ) rem-calc( 5px ) 0 0;
+      transition: 1s;
+      img {
+        border-radius: rem-calc( 5px ) rem-calc( 5px ) 0 0;
+      }
+    }
+    .content-block {
+      background-color: $body-bg-color;
+      padding: rem-calc( 20px ) 0;
+      // border-radius: 0 0 rem-calc( 5px ) rem-calc( 5px );
+      position: relative;
+      z-index: 10;
+    }
+    .terms-block {
+      font-size: rem-calc( 15px );
+    }
+    .tag {
+      font-size: rem-calc( 12px );
+      padding: rem-calc( 8px ) rem-calc( 10px );
+      border-radius: rem-calc( 3px );
+    }
+  }
+  @include media-breakpoint-up( lg ) {
+    flex: 0 0 33.333333%;
+    max-width: 33.333333%;
+  }
+}

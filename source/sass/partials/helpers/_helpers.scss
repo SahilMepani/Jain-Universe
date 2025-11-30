@@ -1,0 +1,87 @@
+.reset-container {
+  max-width: none;
+  margin: 0;
+  padding: 0;
+}
+
+.reset-sm-container {
+  @include media-breakpoint-up( sm ) {
+    max-width: none;
+    margin: 0;
+    padding: 0;
+  }
+}
+
+.reset-md-container {
+  @include media-breakpoint-up( md ) {
+    max-width: none;
+    margin: 0;
+    padding: 0;
+  }
+}
+
+.reset-lg-container {
+  @include media-breakpoint-up( lg ) {
+    max-width: none;
+    margin: 0;
+    padding: 0;
+  }
+}
+
+.reset-md-max-container {
+  @include media-breakpoint-down( md ) {
+    max-width: none;
+    margin: 0;
+    padding: 0;
+  }
+}
+
+.reset-sm-max-container {
+  @include media-breakpoint-down( sm ) {
+    max-width: none;
+    margin: 0;
+    padding: 0;
+  }
+}
+
+.stretch-block {
+  margin-left  : calc( -100vw / 2 + 100% / 2 );
+  margin-right : calc( -100vw / 2 + 100% / 2 );
+  max-width    : 100vw;
+  position: relative;
+  iframe {
+    width: 100%;
+    max-height: 60vh;
+  }
+}
+
+.stretch-md-max-block {
+  @include media-breakpoint-down( md ) {
+    margin-left  : calc( -100vw / 2 + 100% / 2 );
+    margin-right : calc( -100vw / 2 + 100% / 2 );
+    max-width    : 100vw;
+    position: relative;
+    iframe {
+      width: 100%;
+      max-height: 60vh;
+    }
+  }
+}
+
+.img-cover {
+  // make the image cover its container
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  width: auto;
+  height: 100%;
+  @include translate(-50%,-50%);
+}
+
+/*----------  Required  ----------*/
+.list-unstyled {
+  margin-left: 0;
+  > li {
+    list-style: none;
+  }
+}

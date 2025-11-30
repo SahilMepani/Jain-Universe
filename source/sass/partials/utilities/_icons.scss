@@ -1,0 +1,275 @@
+// Custom
+@font-face {
+  font-family: 'icomoon';
+  font-weight: normal;
+  font-style: normal;
+  src: url('fonts/icomoon.eot');
+  src: url('fonts/icomoon.eot?#iefix') format('embedded-opentype'),
+    url('fonts/icomoon.woff') format('woff'),
+    url('fonts/icomoon.ttf') format('truetype'),
+    url('fonts/icomoon.svg#icomoon') format('svg');
+}
+
+.icon-font-before {
+  &:before {
+    @include icon-font-properties;
+  }
+}
+
+.icon-font-after {
+  &:after {
+    @include icon-font-properties;
+  }
+}
+
+.icon-play {
+  &::before {
+    content: $i-play;
+  }
+}
+
+.icon-play-circle {
+  &::before {
+    content: $i-play-circle;
+  }
+}
+
+.icon-mail {
+  &::before {
+    content: $i-mail;
+  }
+}
+
+.icon-cross {
+  &::before {
+    content: $i-cross;
+  }
+}
+
+.icon-cam {
+  &::before {
+    content: $i-cam;
+  }
+}
+
+.icon-pen {
+  &::before {
+    content: $i-pen;
+  }
+}
+
+.icon-menu {
+  &::before {
+    content: $i-menu;
+  }
+}
+
+.icon-music {
+  &::before {
+    content: $i-music;
+  }
+}
+
+.icon-radio {
+  &::before {
+    content: $i-radio;
+  }
+}
+
+.icon-food {
+  &::before {
+    content: $i-food;
+  }
+}
+
+.icon-marker {
+  &::before {
+    content: $i-marker;
+  }
+}
+
+.icon-train {
+  &::before {
+    content: $i-train;
+  }
+}
+
+.icon-share {
+  &::before {
+    content: $i-share;
+  }
+}
+
+.icon-radio-checked {
+  &::before {
+    content: $i-radio-checked;
+  }
+}
+
+.icon-check {
+  &::before {
+    content: $i-check;
+  }
+}
+
+.icon-checkbox-checked {
+  &::before {
+    content: $i-checkbox-checked;
+  }
+}
+
+.icon-vertical-dots {
+  &::before {
+    content: $i-vertical-dots;
+  }
+}
+
+.icon-card {
+  &::before {
+    content: $i-card;
+  }
+}
+
+.icon-heart {
+  &::before {
+    content: $i-heart;
+  }
+}
+
+.icon-heart-outline {
+  &::before {
+    content: $i-heart-outline;
+  }
+}
+
+.icon-home {
+  &::before {
+    content: $i-home;
+  }
+}
+
+.icon-launch {
+  &::before {
+    content: $i-launch;
+  }
+}
+
+.icon-search {
+  &::before {
+    content: $i-search;
+  }
+}
+
+.icon-pen {
+  &::before {
+    content: $i-pen;
+  }
+}
+
+.icon-phone {
+  &::before {
+    content: $i-phone;
+  }
+}
+
+.icon-arrow-down {
+  &::before {
+    content: $i-arrow-down;
+  }
+}
+
+.icon-arrow-left {
+  &::before {
+    content: $i-arrow-left;
+  }
+}
+
+.icon-arrow-right {
+  &::before {
+    content: $i-arrow-right;
+  }
+}
+
+.icon-arrow-up {
+  &::before {
+    content: $i-arrow-up;
+  }
+}
+
+.icon-chevron-down {
+  &::before {
+    content: $i-chevron-down;
+  }
+}
+
+.icon-chevron-left {
+  &::before {
+    content: $i-chevron-left;
+  }
+}
+
+.icon-chevron-right {
+  &::before {
+    content: $i-chevron-right;
+  }
+}
+
+.icon-chevron-up {
+  &::before {
+    content: $i-chevron-up;
+  }
+}
+
+.icon-go-top {
+  &::before {
+    content: $i-go-top;
+  }
+}
+
+.icon-plane {
+  &::before {
+    content: $i-plane;
+  }
+}
+
+.icon-facebook {
+  &::before {
+    content: $i-facebook;
+  }
+}
+
+.icon-gplus {
+  &::before {
+    content: $i-gplus;
+  }
+}
+
+.icon-instagram {
+  &::before {
+    content: $i-instagram;
+  }
+}
+
+.icon-pinterest {
+  &::before {
+    content: $i-pinterest;
+  }
+}
+
+.icon-twitter {
+  &::before {
+    content: $i-twitter;
+  }
+}
+
+.icon-youtube {
+  &::before {
+    content: $i-youtube;
+  }
+}
+
+.icon-whatsapp {
+  &::before {
+    content: $i-whatsapp;
+  }
+}

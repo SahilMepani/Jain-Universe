@@ -1,0 +1,8 @@
+.type-post, .type-page, .type-temple, .type-story {
+  a:not([class]) {
+    border-bottom: rem-calc( 1px ) solid $base-link-color;
+    &:hover, &:focus {
+      border-bottom-color: $base-link-hover-color;
+    }
+  }
+}

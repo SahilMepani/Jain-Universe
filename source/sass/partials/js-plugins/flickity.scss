@@ -1,0 +1,216 @@
+/*! Flickity v2.2.1
+https://flickity.metafizzy.co
+---------------------------------------------- */
+
+.flickity-enabled {
+  position: relative;
+}
+
+.flickity-enabled:focus { outline: none; }
+
+.flickity-viewport {
+  overflow: hidden;
+  position: relative;
+  height: 100%;
+}
+
+.flickity-slider {
+  position: absolute;
+  width: 100%;
+  height: 100%;
+}
+
+/* draggable */
+
+.flickity-enabled.is-draggable {
+  -webkit-tap-highlight-color: transparent;
+  -webkit-user-select: none;
+     -moz-user-select: none;
+      -ms-user-select: none;
+          user-select: none;
+}
+
+.flickity-enabled.is-draggable .flickity-viewport {
+  cursor: move;
+  cursor: -webkit-grab;
+  cursor: grab;
+}
+
+.flickity-enabled.is-draggable .flickity-viewport.is-pointer-down {
+  cursor: -webkit-grabbing;
+  cursor: grabbing;
+}
+
+/* ---- flickity-button ---- */
+
+.flickity-button {
+  cursor: pointer;
+  background: rgba( $yellow, 1 );
+  color: $body-color;
+  border: none;
+  position: absolute;
+  transition: .2s ease-out;
+}
+
+.flickity-button:hover {
+  @include scale( 1.2 );
+}
+
+.flickity-button:focus {
+  outline: none;
+  box-shadow: 0 0 0 rem-calc( 5px ) #19F;
+}
+
+.flickity-button:active {
+  opacity: 0.6;
+}
+
+.flickity-button:disabled {
+  opacity: 0.3;
+  cursor: auto;
+  /* prevent disabled button from capturing pointer up event. #716 */
+  pointer-events: none;
+}
+
+.flickity-button-icon {
+  fill: currentColor;
+}
+
+/* ---- previous/next buttons ---- */
+
+.flickity-prev-next-button {
+  top: 50%;
+  width: rem-calc( 44px );
+  height: rem-calc( 44px );
+  border-radius: 50%;
+  /* vertically center */
+  transform: translateY(-50%);
+}
+
+.flickity-prev-next-button.previous { left: rem-calc( 10px ); }
+.flickity-prev-next-button.next { right: rem-calc( 10px ); }
+/* right to left */
+.flickity-rtl .flickity-prev-next-button.previous {
+  left: auto;
+  right: rem-calc( 10px );
+}
+.flickity-rtl .flickity-prev-next-button.next {
+  right: auto;
+  left: rem-calc( 10px );
+}
+
+.flickity-prev-next-button .flickity-button-icon {
+  position: absolute;
+  left: 20%;
+  top: 20%;
+  width: 60%;
+  height: 60%;
+}
+
+/* ---- page dots ---- */
+
+.flickity-page-dots {
+  position: absolute;
+  width: 100%;
+  bottom: rem-calc( -25px );
+  padding: 0;
+  margin: 0;
+  list-style: none;
+  text-align: center;
+  line-height: 1;
+}
+
+.flickity-rtl .flickity-page-dots { direction: rtl; }
+
+.flickity-page-dots .dot {
+  display: inline-block;
+  width: rem-calc( 10px );
+  height: rem-calc( 10px );
+  margin: 0 rem-calc( 8px );
+  background: $body-color;
+  border-radius: 50%;
+  opacity: 0.25;
+  cursor: pointer;
+}
+
+.flickity-page-dots .dot.is-selected {
+  opacity: 1;
+}
+
+
+/* Flickity fullscreen v1.0.1
+------------------------- */
+
+.flickity-enabled.is-fullscreen {
+  position: fixed;
+  left: 0;
+  top: 0;
+  width: 100%;
+  height: 100%;
+  background: hsla(0, 0%, 0%, 0.9);
+  padding-bottom: rem-calc( 35px );
+  z-index: 1;
+  .flickity-button {
+    background: $yellow;
+  }
+}
+
+.flickity-enabled.is-fullscreen .flickity-page-dots {
+  bottom: rem-calc( 10px );
+}
+
+.flickity-enabled.is-fullscreen .flickity-page-dots .dot {
+  background: white;
+}
+
+/* prevent page scrolling when flickity is fullscreen */
+html.is-flickity-fullscreen {
+  overflow: hidden;
+}
+
+/* ---- flickity-fullscreen-button ---- */
+
+.flickity-fullscreen-button {
+  display: block;
+  right: rem-calc( 10px );
+  bottom: rem-calc( 10px );
+  width: rem-calc( 24px );
+  height: rem-calc( 24px );
+  border-radius: rem-calc( 2px );
+  .is-fullscreen & {
+    top: rem-calc( 10px );
+    bottom: auto;
+  }
+  @include media-breakpoint-up( lg ) {
+    right: rem-calc( 25px );
+    bottom: rem-calc( 25px );
+    width: rem-calc( 40px );
+    height: rem-calc( 40px );
+    border-radius: rem-calc( 5px );
+  }
+}
+
+/* right-to-left */
+.flickity-rtl .flickity-fullscreen-button {
+  right: auto;
+  left: rem-calc( 10px );
+}
+
+.flickity-fullscreen-button-exit { display: none; }
+
+.flickity-enabled.is-fullscreen .flickity-fullscreen-button-exit { display: block; }
+.flickity-enabled.is-fullscreen .flickity-fullscreen-button-view { display: none; }
+
+.flickity-fullscreen-button .flickity-button-icon {
+  position: absolute;
+  width: rem-calc( 14px );
+  height: rem-calc( 14px );
+  left: rem-calc( 5px );
+  top: rem-calc( 5px );
+  @include media-breakpoint-up( lg ) {
+    width: rem-calc( 20px );
+    height: rem-calc( 20px );
+    left: rem-calc( 10px );
+    top: rem-calc( 10px );
+  }
+}

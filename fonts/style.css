@@ -1,0 +1,150 @@
+@font-face {
+  font-family: 'icomoon';
+  src:  url('fonts/icomoon.eot?fod5dl');
+  src:  url('fonts/icomoon.eot?fod5dl#iefix') format('embedded-opentype'),
+    url('fonts/icomoon.ttf?fod5dl') format('truetype'),
+    url('fonts/icomoon.woff?fod5dl') format('woff'),
+    url('fonts/icomoon.svg?fod5dl#icomoon') format('svg');
+  font-weight: normal;
+  font-style: normal;
+  font-display: block;
+}
+
+[class^="icon-"], [class*=" icon-"] {
+  /* use !important to prevent issues with browser extensions that change fonts */
+  font-family: 'icomoon' !important;
+  speak: none;
+  font-style: normal;
+  font-weight: normal;
+  font-variant: normal;
+  text-transform: none;
+  line-height: 1;
+
+  /* Better Font Rendering =========== */
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+.icon-iconfinder_Whatsapp_104801:before {
+  content: "\e907";
+}
+.icon-play_arrow:before {
+  content: "\e900";
+}
+.icon-play_circle_outline:before {
+  content: "\e901";
+}
+.icon-videocam:before {
+  content: "\e921";
+}
+.icon-email:before {
+  content: "\e90e";
+}
+.icon-cross:before {
+  content: "\e62e";
+}
+.icon-create:before {
+  content: "\e910";
+}
+.icon-dehaze:before {
+  content: "\e913";
+}
+.icon-music_note:before {
+  content: "\e914";
+}
+.icon-radio:before {
+  content: "\e904";
+}
+.icon-local_restaurant:before {
+  content: "\e905";
+}
+.icon-pin_drop:before {
+  content: "\e902";
+}
+.icon-train:before {
+  content: "\e90f";
+}
+.icon-check:before {
+  content: "\e906";
+}
+.icon-more_vert:before {
+  content: "\e918";
+}
+.icon-share:before {
+  content: "\e919";
+}
+.icon-radio_button_checked:before {
+  content: "\e908";
+}
+.icon-check_circle:before {
+  content: "\e922";
+}
+.icon-credit_card:before {
+  content: "\e920";
+}
+.icon-favorite:before {
+  content: "\e92a";
+}
+.icon-favorite_outline:before {
+  content: "\e92b";
+}
+.icon-home:before {
+  content: "\e912";
+}
+.icon-launch:before {
+  content: "\e92c";
+}
+.icon-search:before {
+  content: "\e909";
+}
+.icon-settings_phone:before {
+  content: "\e90b";
+}
+.icon-arrow-down:before {
+  content: "\e903";
+}
+.icon-arrow-left:before {
+  content: "\e90c";
+}
+.icon-arrow-right:before {
+  content: "\e90d";
+}
+.icon-arrow-up:before {
+  content: "\e90a";
+}
+.icon-chevron-thin-down:before {
+  content: "\e91a";
+}
+.icon-chevron-thin-left:before {
+  content: "\e91b";
+}
+.icon-chevron-thin-right:before {
+  content: "\e91c";
+}
+.icon-chevron-thin-up:before {
+  content: "\e91d";
+}
+.icon-chevron-with-circle-up:before {
+  content: "\e91e";
+}
+.icon-aircraft:before {
+  content: "\e911";
+}
+.icon-facebook-with-circle:before {
+  content: "\e923";
+}
+.icon-google-with-circle:before {
+  content: "\e924";
+}
+.icon-instagram-with-circle:before {
+  content: "\e925";
+}
+.icon-pinterest-with-circle:before {
+  content: "\e926";
+}
+.icon-twitter-with-circle:before {
+  content: "\e927";
+}
+.icon-youtube-with-circle:before {
+  content: "\e928";
+}
